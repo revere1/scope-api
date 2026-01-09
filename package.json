@@ -8,7 +8,7 @@
     "mysqlExport": "mysql -u root -p -n < scopeDump.sql "
   },
   "dependencies": {
-    "aws-sdk": "2.493.0",
+    "aws-sdk": "2.1693.0",
     "config": "^3.2.0",
     "cookie-parser": "~1.4.3",
     "cors": "^2.8.5",
